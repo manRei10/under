@@ -1,12 +1,17 @@
-# Under
+# Under 1.2
 
-Hold Option and scroll over any Mac window or split-screen pane to flip stacked windows in place.
+Hold `⌥ Option` and scroll over any Mac window or split-screen pane to flip overlapping windows front to back right under your cursor.
 
-## Key Capabilities
+![Under 1.2 flipping stacked windows on the left split pane while Spec.pdf stays untouched](https://manreilab.vercel.app/under-hero.png)
 
-- Flips through overlapping windows directly under your cursor with Option + scroll, without rearranging your desktop or losing your split-screen layout.
-- Works inside macOS split-screen panes and multi-display setups without moving window frames.
-- Built in native Swift and AppKit for macOS 14 Sonoma or later (Apple-notarized Universal binary for Apple Silicon and Intel, offline with zero telemetry).
+## Why Under
+
+When you keep a reference document pinned on one half of a split screen and stack Browser, Terminal, and Notes on the other half, `⌘Tab` breaks your layout and Mission Control zooms the entire monitor out. Under flips only the overlapping windows directly beneath your cursor without touching the opposite pane or moving window frames.
+
+- **Split-Screen Isolation**: Flips only the window stack under your pointer; the opposite pane stays untouched.
+- **Direct HUD Click Selection**: Click any row in the compact monochrome floating HUD to jump straight to it.
+- **Natural Scroll Sync + Calmed Physics**: Matches your macOS scroll direction and suppresses trackpad momentum overshoot.
+- **924 KB Native Swift**: Apple-notarized Universal binary (Apple Silicon + Intel), macOS 14+, Accessibility permission only, offline with zero telemetry.
 
 ## Install
 
@@ -18,10 +23,12 @@ brew install --cask manRei10/tap/under
 
 ### Direct Download
 
-- **Apple-notarized Universal DMG:** [https://manreilab.vercel.app/download/under](https://manreilab.vercel.app/download/under)
+- **GitHub Release (.dmg):** [Under-1.2.0.dmg](https://github.com/manRei10/under/releases/tag/v1.2.0)
 - **Product Page & Demo Video:** [https://manreilab.vercel.app/under](https://manreilab.vercel.app/under)
+- **SHA-256:** `a898f5c8ed34001873d2f27685cbb5f09f084dfafa3b68cf1b523453760076e9`
 
-## License
+## License & Support
 
-- **$12 one-time purchase** (includes a 7-day free trial)
-- Activates on up to **3 Macs** with **no subscription**
+- **7-day full trial** (no credit card or account required), then **$12 one-time** for up to 3 Macs (no subscription, 14-day no-questions refund).
+- Buy Lifetime License: [Polar Checkout](https://buy.polar.sh/polar_cl_AW1dyUnz8THDkRW2TSGO8QxRoF5XdIsd8A2ZA078DHg)
+- Support: `manreilab@proton.me` · Built by Manrei Yonemura ([Manrei Lab](https://manreilab.vercel.app))
